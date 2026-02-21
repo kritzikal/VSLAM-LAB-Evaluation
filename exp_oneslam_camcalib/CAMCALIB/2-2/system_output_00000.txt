@@ -1,0 +1,5 @@
+✨ Pixi task (execute-mono in oneslam-dev): python vslamlab_oneslam_mono.py --sequence_path /home/kritzikal/VSLAM-LAB-Benchmark/CAMCALIB/2-2 --calibration_yaml /home/kritzikal/VSLAM-LAB-Benchmark/CAMCALIB/2-2/calibration.yaml --rgb_csv /home/kritzikal/VSLAM-LAB-Evaluation/exp_oneslam_camcalib/CAMCALIB/2-2/rgb_exp.csv --exp_folder /home/kritzikal/VSLAM-LAB-Evaluation/exp_oneslam_camcalib/CAMCALIB/2-2 --exp_it 0 --settings_yaml /home/kritzikal/VSLAM-LAB/Baselines/OneSLAM-DEV/vslamlab_oneslam-dev_settings.yaml --verbose 1 --mode mono
+  File "/home/kritzikal/VSLAM-LAB/Baselines/OneSLAM-DEV/vslamlab_oneslam_mono.py", line 202
+    writer.writerow([f"{ts:.5f}", tx,/- 1.1120      592.9597 +/- 2.4489  ]
+                                     ^
+SyntaxError: invalid syntax

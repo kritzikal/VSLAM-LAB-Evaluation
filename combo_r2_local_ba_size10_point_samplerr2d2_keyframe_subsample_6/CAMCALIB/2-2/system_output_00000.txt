@@ -1,0 +1,23 @@
+✨ Pixi task (execute-mono in oneslam-dev): python vslamlab_oneslam_mono.py --sequence_path /home/kritzikal/VSLAM-LAB-Benchmark/CAMCALIB/2-2 --calibration_yaml /home/kritzikal/VSLAM-LAB-Benchmark/CAMCALIB/2-2/calibration.yaml --rgb_csv /home/kritzikal/VSLAM-LAB-Evaluation/combo_r2_local_ba_size10_point_samplerr2d2_keyframe_subsample_6/CAMCALIB/2-2/rgb_exp.csv --exp_folder /home/kritzikal/VSLAM-LAB-Evaluation/combo_r2_local_ba_size10_point_samplerr2d2_keyframe_subsample_6/CAMCALIB/2-2 --exp_it 0 --settings_yaml /home/kritzikal/VSLAM-LAB/Baselines/OneSLAM-DEV/vslamlab_oneslam-dev_settings.yaml --verbose 1 --mode mono
+[OneSLAM] Running on sequence: /home/kritzikal/VSLAM-LAB-Benchmark/CAMCALIB/2-2
+[OneSLAM] Settings: {'lumen_mask_low_threshold': 0.05, 'lumen_mask_high_threshold': 0.95, 'ransac_localization': True, 'update_localized_pose': False, 'depth_scale': 3.0, 'depth_estimator': 'constant', 'keyframe_subsample': 6, 'keyframe_decision': 'subsample', 'section_length': 13, 'past_frame_size': 5, 'tracking_ba_iterations': 20, 'local_ba_size': 10, 'global_ba_iterations': 0, 'point_sampler': 'r2d2', 'pose_guesser': 'last_pose', 'tracked_point_num_min': 200, 'tracked_point_num_max': 2000, 'localization_track_num': 50, 'minimum_new_points': 0, 'point_resample_cooldown': 1, 'cotracker_model': 'cotracker_stride_4_wind_8', 'cotracker_window_size': 8, 'img_width': -1, 'img_height': -1}
+[OneSLAM] Undistorting images: dist=[-0.13314236  0.12254656 -0.00310511 -0.00491375 -0.03490334]
+[OneSLAM] Original intrinsics: fx=875.4 fy=876.2 cx=655.1 cy=633.1
+[OneSLAM] New intrinsics: fx=840.2 fy=843.9 cx=644.8 cy=626.9
+[OneSLAM] Using CLI interface
+[OneSLAM] Command: python /home/kritzikal/VSLAM-LAB/Baselines/OneSLAM-DEV/run_slam.py --data_root /home/kritzikal/VSLAM-LAB-Evaluation/combo_r2_local_ba_size10_point_samplerr2d2_keyframe_subsample_6/CAMCALIB/2-2/oneslam_work_00000 --output_folder /home/kritzikal/VSLAM-LAB-Evaluation/combo_r2_local_ba_size10_point_samplerr2d2_keyframe_subsample_6/CAMCALIB/2-2/oneslam_output_00000 --lumen_mask_low_threshold 0.05 --lumen_mask_high_threshold 0.95 --depth_scale 3.0 --depth_estimator constant --keyframe_subsample 6 --keyframe_decision subsample --section_length 13 --past_frame_size 5 --tracking_ba_iterations 20 --local_ba_size 10 --global_ba_iterations 0 --point_sampler r2d2 --pose_guesser last_pose --tracked_point_num_min 200 --tracked_point_num_max 2000 --localization_track_num 50 --minimum_new_points 0 --point_resample_cooldown 1 --cotracker_model cotracker_stride_4_wind_8 --cotracker_window_size 8 --ransac_localization
+Number of frames to process:  542
+
+[OneSLAM] Warning: process exited with code 1
+[OneSLAM] Last stderr: line 1750, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/kritzikal/VSLAM-LAB/Baselines/OneSLAM-DEV/cotracker/models/core/cotracker/cotracker.py", line 233, in forward
+    assert torch.allclose(
+RuntimeError: CUDA error: out of memory
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+
+[OneSLAM] Full debug log: /home/kritzikal/VSLAM-LAB-Evaluation/combo_r2_local_ba_size10_point_samplerr2d2_keyframe_subsample_6/CAMCALIB/2-2/oneslam_debug_00000.log
+[OneSLAM] No output poses found

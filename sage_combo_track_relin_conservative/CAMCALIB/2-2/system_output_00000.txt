@@ -1,0 +1,14 @@
+✨ Pixi task (execute-mono in sageslam-dev): python vslamlab_sageslam_mono.py --sequence_path /home/kritzikal/VSLAM-LAB-Benchmark/CAMCALIB/2-2 --calibration_yaml /home/kritzikal/VSLAM-LAB-Benchmark/CAMCALIB/2-2/calibration.yaml --rgb_csv /home/kritzikal/VSLAM-LAB-Evaluation/sage_combo_track_relin_conservative/CAMCALIB/2-2/rgb_exp.csv --exp_folder /home/kritzikal/VSLAM-LAB-Evaluation/sage_combo_track_relin_conservative/CAMCALIB/2-2 --exp_it 0 --settings_yaml /home/kritzikal/VSLAM-LAB/Baselines/SAGE-SLAM-DEV/vslamlab_sageslam-dev_settings.yaml --verbose 1 --mode mono --enable_gui false
+[SAGE-SLAM] Running on sequence: /home/kritzikal/VSLAM-LAB-Benchmark/CAMCALIB/2-2
+[SAGE-SLAM] Creating HDF5 from 542 images...
+[SAGE-SLAM] Undistorting images (k1=-0.1331, k2=0.1225)
+[SAGE-SLAM]   Original intrinsics: fx=875.4 fy=876.2 cx=655.1 cy=633.1
+[SAGE-SLAM]   Undistorted intrinsics: fx=840.2 fy=843.9 cx=644.8 cy=626.9
+[SAGE-SLAM] Crop to 5:4 landscape: (30,161)-(1340,1209) = 1310x1048
+[SAGE-SLAM] Resizing 1310x1048 -> 640x512
+[SAGE-SLAM] Circular mask: center=(320,256), radius=320
+[SAGE-SLAM] Mask coverage: 88.0% of image
+[SAGE-SLAM] HDF5 created: 533.2 MB
+[SAGE-SLAM] Running Docker container...
+[SAGE-SLAM] Completed in 115.43s
+[SAGE-SLAM] Tracked 261/542 frames

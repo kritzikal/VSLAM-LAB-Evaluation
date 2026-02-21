@@ -1,0 +1,40 @@
+✨ Pixi task (execute-mono in sageslam-dev): python vslamlab_sageslam_mono.py --sequence_path /home/kritzikal/VSLAM-LAB-Benchmark/CAMCALIB/2-2 --calibration_yaml /home/kritzikal/VSLAM-LAB-Benchmark/CAMCALIB/2-2/calibration.yaml --rgb_csv /home/kritzikal/VSLAM-LAB-Evaluation/sage_ablation_tracking_desc_num_keypoints_128/CAMCALIB/2-2/rgb_exp.csv --exp_folder /home/kritzikal/VSLAM-LAB-Evaluation/sage_ablation_tracking_desc_num_keypoints_128/CAMCALIB/2-2 --exp_it 0 --settings_yaml /home/kritzikal/VSLAM-LAB/Baselines/SAGE-SLAM-DEV/vslamlab_sageslam-dev_settings.yaml --verbose 1 --mode mono --enable_gui false
+[SAGE-SLAM] Running on sequence: /home/kritzikal/VSLAM-LAB-Benchmark/CAMCALIB/2-2
+[SAGE-SLAM] Creating HDF5 from 542 images...
+[SAGE-SLAM] Resizing 1374x1371 -> 640x640 (scale=0.466)
+[SAGE-SLAM] HDF5 created: 666.5 MB
+[SAGE-SLAM] Running Docker container...
+[SAGE-SLAM] Docker execution finished (exit code 139)
+[bt]: (41) /opt/conda/lib/python3.8/site-packages/torch/lib/libtorch_cpu.so(_ZN2at6native6conv2dERKNS_6TensorES3_S3_N3c108ArrayRefIlEES6_S6_l+0x79) [0x7d55eb8e64f9]
+[bt]: (42) /opt/conda/lib/python3.8/site-packages/torch/lib/libtorch_cpu.so(+0x1b50cc8) [0x7d55ec40ccc8]
+[bt]: (43) /opt/conda/lib/python3.8/site-packages/torch/lib/libtorch_cpu.so(+0x1c0fa08) [0x7d55ec4cba08]
+[bt]: (44) /opt/conda/lib/python3.8/site-packages/torch/lib/libtorch_cpu.so(+0x3cf4f7c) [0x7d55ee5b0f7c]
+[bt]: (45) /opt/conda/lib/python3.8/site-packages/torch/lib/libtorch_cpu.so(+0x3b0c75a) [0x7d55ee3c875a]
+[bt]: (46) /opt/conda/lib/python3.8/site-packages/torch/lib/libtorch_cpu.so(_ZN5torch3jit16InterpreterState3runERSt6vectorIN3c106IValueESaIS4_EE+0x30) [0x7d55ee3b8630]
+[bt]: (47) /opt/conda/lib/python3.8/site-packages/torch/lib/libtorch_cpu.so(+0x3aef534) [0x7d55ee3ab534]
+[bt]: (48) /opt/conda/lib/python3.8/site-packages/torch/lib/libtorch_cpu.so(_ZN5torch3jit13GraphFunctionclESt6vectorIN3c106IValueESaIS4_EERKSt13unordered_mapINSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEES4_St4hashISD_ESt8equal_toISD_ESaISt4pairIKSD_S4_EEE+0x3e) [0x7d55ee123d9e]
+[bt]: (49) /opt/conda/lib/python3.8/site-packages/torch/lib/libtorch_cpu.so(_ZN5torch3jit6MethodclESt6vectorIN3c106IValueESaIS4_EERKSt13unordered_mapINSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEES4_St4hashISD_ESt8equal_toISD_ESaISt4pairIKSD_S4_EEE+0x168) [0x7d55ee133748]
+signal 11 (Segmentation fault), address is (nil) from 0x7d55a50e0876
+[bt]: (1) /usr/lib/x86_64-linux-gnu/libc.so.6(+0x46876) [0x7d55a50e0876]
+[bt]: (2) /usr/lib/x86_64-linux-gnu/libc.so.6(+0x46876) [0x7d55a50e0876]
+[bt]: (3) /usr/lib/x86_64-linux-gnu/libc.so.6(on_exit+0) [0x7d55a50e0a60]
+[bt]: (4) /home/kritzikal/build/Release/sources/core/libdf_core.so(_ZN2df31photometric_jac_error_calculateILi16ELi16EEEvRN2at6TensorES3_RfS2_S2_S2_S2_S2_S2_S2_S2_S2_S2_S2_S2_S2_S2_S2_S2_fRKNS_13CameraPyramidIfEEfS2_+0x106c) [0x7d55f4210b8c]
+[bt]: (5) /home/kritzikal/build/Release/sources/core/libdf_core.so(_ZNK2df17PhotometricFactorIfLi16EE23ComputeJacobianAndErrorERKN6Sophus3SE3IfLi0EEES6_RKN5Eigen6MatrixIdLin1ELi1ELi0ELin1ELi1EEERKf+0x988) [0x7d55f40de648]
+[bt]: (6) /home/kritzikal/build/Release/sources/core/libdf_core.so(_ZNK2df17PhotometricFactorIfLi16EE9linearizeERKN5gtsam6ValuesE+0xec) [0x7d55f40e0e1c]
+[bt]: (7) /home/kritzikal/system/thirdparty/install_Release/lib/libgtsam.so.4(+0x3b983c) [0x7d55a57b983c]
+[bt]: (8) /home/kritzikal/system/thirdparty/install_Release/lib/libgtsam.so.4(+0x3b9bb5) [0x7d55a57b9bb5]
+[bt]: (9) /usr/lib/x86_64-linux-gnu/libtbb.so.2(+0x2c545) [0x7d55a27a8545]
+[bt]: (10) /usr/lib/x86_64-linux-gnu/libtbb.so.2(+0x2c80f) [0x7d55a27a880f]
+[bt]: (11) /usr/lib/x86_64-linux-gnu/libtbb.so.2(+0x29b68) [0x7d55a27a5b68]
+[bt]: (12) /home/kritzikal/system/thirdparty/install_Release/lib/libgtsam.so.4(_ZNK5gtsam20NonlinearFactorGraph9linearizeERKNS_6ValuesE+0x1d3) [0x7d55a57bb8c3]
+[bt]: (13) /home/kritzikal/system/thirdparty/install_Release/lib/libgtsam.so.4(_ZNK5gtsam10UpdateImpl19linearizeNewFactorsERKNS_20NonlinearFactorGraphERKNS_6ValuesEmRKSt6vectorImN3tbb13tbb_allocatorImEEEPNS_19GaussianFactorGraphE+0x39) [0x7d55a578d319]
+[bt]: (14) /home/kritzikal/system/thirdparty/install_Release/lib/libgtsam.so.4(_ZN5gtsam5ISAM26updateERKNS_20NonlinearFactorGraphERKNS_6ValuesERKNS_17ISAM2UpdateParamsE+0x262) [0x7d55a577e952]
+[bt]: (15) /home/kritzikal/system/thirdparty/install_Release/lib/libgtsam.so.4(_ZN5gtsam5ISAM26updateERKNS_20NonlinearFactorGraphERKNS_6ValuesERKSt6vectorImN3tbb13tbb_allocatorImEEERKN5boost8optionalINS_7FastMapImiEEEERKNSF_INS_8FastListImEEEESP_b+0x172) [0x7d55a577e3c2]
+[bt]: (16) /home/kritzikal/build/Release/sources/core/libdf_core.so(_ZN2df6MapperIfLi16EE11MappingStepERKSt6vectorIlSaIlEEb+0x6ba) [0x7d55f41affda]
+[bt]: (17) /home/kritzikal/build/Release/sources/core/libdf_core.so(_ZN2df11DeepFactorsIfLi16EE14MappingBackendEv+0x1ed) [0x7d55f41d39cd]
+[bt]: (18) /home/kritzikal/build/Release/sources/core/libdf_core.so(_ZN2df11DeepFactorsIfLi16EE21MappingBackendWrapperEPv+0xd) [0x7d55f41d3f5d]
+[bt]: (19) /usr/lib/x86_64-linux-gnu/libpthread.so.0(+0x8609) [0x7d55f49e6609]
+[bt]: (20) /usr/lib/x86_64-linux-gnu/libc.so.6(clone+0x43) [0x7d55a51b9353]
+[SAGE-SLAM] Warning: No trajectory file found in /tmp/sageslam_n5jj11qx/output/run_data_2026-02-21-04:33:57
+[SAGE-SLAM] Output files: ['/tmp/sageslam_n5jj11qx/output/run_data_2026-02-21-04:33:57', '/tmp/sageslam_n5jj11qx/output/run_data_2026-02-21-04:33:57/df_demo.INFO', '/tmp/sageslam_n5jj11qx/output/run_data_2026-02-21-04:33:57/info.log20260221-043400.1', '/tmp/sageslam_n5jj11qx/output/run_data_2026-02-21-04:33:57/df.flags']
+[SAGE-SLAM] Completed in 46.61s

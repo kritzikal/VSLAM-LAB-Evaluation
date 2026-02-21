@@ -1,0 +1,713 @@
+✨ Pixi task (execute-mono in mast3rslam): vslamlab_mast3rslam_mono --sequence_path /home/kritzikal/VSLAM-LAB-Benchmark/CAMCALIB/2-2 --calibration_yaml /home/kritzikal/VSLAM-LAB-Benchmark/CAMCALIB/2-2/calibration.yaml --rgb_csv /home/kritzikal/VSLAM-LAB-Evaluation/exp_mast3rslam_camcalib/CAMCALIB/2-2/rgb_exp.csv --exp_folder /home/kritzikal/VSLAM-LAB-Evaluation/exp_mast3rslam_camcalib/CAMCALIB/2-2 --exp_it 0 --settings_yaml /home/kritzikal/VSLAM-LAB/Baselines/MASt3R-SLAM/vslamlab_mast3rslam_settings.yaml --verbose 0 --mode mono --checkpoints_dir /home/kritzikal/VSLAM-LAB/Baselines/MASt3R-SLAM/checkpoints --use_calib 0
+Warning, cannot find cuda-compiled version of RoPE2D, using a slow pytorch version instead
+{'single_thread': True, 'dataset': {'subsample': 1, 'img_downsample': 1, 'center_principle_point': True}, 'matching': {'max_iter': 10, 'lambda_init': 1e-08, 'convergence_thresh': 1e-06, 'dist_thresh': 0.1, 'radius': 3, 'dilation_max': 5}, 'tracking': {'min_match_frac': 0.02, 'max_iters': 50, 'C_conf': 0.0, 'Q_conf': 1.5, 'rel_error': 0.001, 'delta_norm': 0.001, 'huber': 1.345, 'match_frac_thresh': 0.15, 'sigma_ray': 0.003, 'sigma_dist': 10.0, 'sigma_pixel': 1.0, 'sigma_depth': 10.0, 'sigma_point': 0.05, 'pixel_border': -10, 'depth_eps': 1e-06, 'filtering_mode': 'weighted_pointmap', 'filtering_score': 'median'}, 'local_opt': {'pin': 1, 'window_size': 1000000.0, 'C_conf': 0.0, 'Q_conf': 1.5, 'min_match_frac': 0.05, 'pixel_border': -10, 'depth_eps': 1e-06, 'max_iters': 10, 'sigma_ray': 0.003, 'sigma_dist': 10.0, 'sigma_pixel': 1.0, 'sigma_depth': 10.0, 'sigma_point': 0.05, 'delta_norm': 1e-08, 'use_cuda': True}, 'retrieval': {'k': 3, 'min_thresh': 0.005}, 'reloc': {'min_match_frac': 0.1, 'strict': False}, 'use_calib': False}
+Use calibration: False
+... loading model from /home/kritzikal/VSLAM-LAB/Baselines/MASt3R-SLAM/checkpoints/MASt3R_ViTLarge_BaseDecoder_512_catmlpdpt_metric.pth
+instantiating : AsymmetricMASt3R(enc_depth=24, dec_depth=12, enc_embed_dim=1024, dec_embed_dim=768, enc_num_heads=16, dec_num_heads=12, pos_embed='RoPE100',img_size=(512, 512), head_type='catmlp+dpt', output_mode='pts3d+desc24', depth_mode=('exp', -inf, inf), conf_mode=('exp', 1, inf), patch_embed_cls='PatchEmbedDust3R', two_confs=True, desc_conf_mode=('exp', 0, inf), landscape_only=False)
+<All keys matched successfully>
+/home/kritzikal/VSLAM-LAB/.pixi/envs/mast3rslam/lib/python3.11/site-packages/mast3r_slam/frame.py:116: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /home/conda/feedstock_root/build_artifacts/libtorch_1746251341172/work/torch/csrc/utils/tensor_numpy.cpp:203.)
+  uimg = torch.from_numpy(img["unnormalized_img"]) / 255.0
+Warning, cannot find cuda-compiled version of RoPE2D, using a slow pytorch version instead
+Loading retrieval model from /home/kritzikal/VSLAM-LAB/Baselines/MASt3R-SLAM/checkpoints/MASt3R_ViTLarge_BaseDecoder_512_catmlpdpt_metric_retrieval_trainingfree.pth
+Database retrieval 2 :  {0}
+Database retrieval 3 :  {0, 1}
+Database retrieval 4 :  {1, 2}
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 0]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 2]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 2]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [3, 2, 4]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [3, 2, 4]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [2, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [3, 2, 4]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [3, 2, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [3, 2, 4]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [3, 4, 2]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [3, 2, 4]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [3, 2, 4]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [3, 2, 4]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [2, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [2, 3, 4]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [2, 3, 4]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [3, 4, 2]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [3, 4, 2]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [3, 4, 2]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 2]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 2]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 2]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 2]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [3, 4, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [3, 4, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [3, 4, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [3, 4, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [3, 4, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [3, 4, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [3, 4, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [3, 4, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [3, 4, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [3, 4, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [3, 4, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [3, 4, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [3, 4, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [3, 4, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [3, 4, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [3, 4, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [3, 4, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [3, 4, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [3, 4, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 2]Processed 0.0 %
+Processed 0.18518518518518517 %
+[Track] frame 1: match_frac=0.7790, valid_match=218234/253952, valid_Cf=253952, valid_Ck=253952, valid_Q=208935
+Processed 0.37037037037037035 %
+[Track] frame 2: match_frac=0.6627, valid_match=199062/253952, valid_Cf=253952, valid_Ck=253952, valid_Q=176556
+Processed 0.5555555555555556 %
+[Track] frame 3: match_frac=0.6268, valid_match=194217/253952, valid_Cf=253952, valid_Ck=253952, valid_Q=166636
+Processed 0.7407407407407407 %
+[Track] frame 4: match_frac=0.4575, valid_match=178277/253952, valid_Cf=253952, valid_Ck=253952, valid_Q=118596
+Processed 0.9259259259259259 %
+[Track] frame 5: match_frac=0.4484, valid_match=170118/253952, valid_Cf=253952, valid_Ck=253952, valid_Q=116080
+Processed 1.1111111111111112 %
+[Track] frame 6: match_frac=0.3480, valid_match=148888/253952, valid_Cf=253952, valid_Ck=253952, valid_Q=89333
+Processed 1.2962962962962963 %
+[Track] frame 7: match_frac=0.2750, valid_match=139448/253952, valid_Cf=253952, valid_Ck=253952, valid_Q=70767
+Processed 1.4814814814814814 %
+[Track] frame 8: match_frac=0.1623, valid_match=136580/253952, valid_Cf=253952, valid_Ck=253952, valid_Q=41561
+Processed 1.6666666666666667 %
+[Track] frame 9: match_frac=0.1694, valid_match=128794/253952, valid_Cf=253952, valid_Ck=253952, valid_Q=43389
+Processed 1.8518518518518519 %
+[Track] frame 10: match_frac=0.0796, valid_match=131953/253952, valid_Cf=253952, valid_Ck=253952, valid_Q=20259
+Processed 2.037037037037037 %
+[Track] frame 11: match_frac=0.8296, valid_match=226733/253952, valid_Cf=253952, valid_Ck=253952, valid_Q=218291
+Processed 2.2222222222222223 %
+[Track] frame 12: match_frac=0.8102, valid_match=218971/253952, valid_Cf=253952, valid_Ck=253952, valid_Q=213712
+Processed 2.4074074074074074 %
+[Track] frame 13: match_frac=0.6560, valid_match=203889/253952, valid_Cf=253952, valid_Ck=253952, valid_Q=177610
+Processed 2.5925925925925926 %
+[Track] frame 14: match_frac=0.6545, valid_match=204238/253952, valid_Cf=253952, valid_Ck=253952, valid_Q=176863
+Processed 2.7777777777777777 %
+[Track] frame 15: match_frac=0.4833, valid_match=205544/253952, valid_Cf=253952, valid_Ck=253952, valid_Q=123073
+Processed 2.962962962962963 %
+[Track] frame 16: match_frac=0.3930, valid_match=181018/253952, valid_Cf=253952, valid_Ck=253952, valid_Q=99899
+Processed 3.1481481481481484 %
+[Track] frame 17: match_frac=0.3689, valid_match=174387/253952, valid_Cf=253952, valid_Ck=253952, valid_Q=93898
+Processed 3.3333333333333335 %
+[Track] frame 18: match_frac=0.3524, valid_match=167776/253952, valid_Cf=253952, valid_Ck=253952, valid_Q=89793
+Processed 3.5185185185185186 %
+[Track] frame 19: match_frac=0.2125, valid_match=154467/253952, valid_Cf=253952, valid_Ck=253952, valid_Q=54112
+Processed 3.7037037037037037 %
+[Track] frame 20: match_frac=0.1514, valid_match=162308/253952, valid_Cf=253952, valid_Ck=253952, valid_Q=38501
+Processed 3.888888888888889 %
+[Track] frame 21: match_frac=0.1021, valid_match=160238/253952, valid_Cf=253952, valid_Ck=253952, valid_Q=25965
+Processed 4.074074074074074 %
+[Track] frame 22: match_frac=0.6567, valid_match=216864/253952, valid_Cf=253952, valid_Ck=253952, valid_Q=171017
+Processed 4.2592592592592595 %
+[Track] frame 23: match_frac=0.6615, valid_match=216082/253952, valid_Cf=253952, valid_Ck=253952, valid_Q=172402
+Processed 4.444444444444445 %
+[Track] frame 24: match_frac=0.2188, valid_match=185981/253952, valid_Cf=253952, valid_Ck=253952, valid_Q=56481
+Processed 4.62962962962963 %
+[Track] frame 25: match_frac=0.0414, valid_match=167064/253952, valid_Cf=253952, valid_Ck=253952, valid_Q=10611
+Processed 4.814814814814815 %
+[Track] frame 26: match_frac=0.1271, valid_match=188551/253952, valid_Cf=253952, valid_Ck=253952, valid_Q=32614
+Processed 5.0 %
+[Track] frame 27: match_frac=0.8447, valid_match=235164/253952, valid_Cf=253952, valid_Ck=253952, valid_Q=217276
+Processed 5.185185185185185 %
+[Track] frame 28: match_frac=0.0150, valid_match=167889/253952, valid_Cf=253952, valid_Ck=253952, valid_Q=3828
+Skipped frame 28
+Processed 5.37037037037037 %
+Processed 5.555555555555555 %
+FPS: 1.6955089127219398
+Processed 5.7407407407407405 %
+Processed 5.925925925925926 %
+Processed 6.111111111111111 %
+Processed 6.296296296296297 %
+Processed 6.481481481481482 %
+Processed 6.666666666666667 %
+Processed 6.851851851851852 %
+Processed 7.037037037037037 %
+Processed 7.222222222222222 %
+Processed 7.407407407407407 %
+Processed 7.592592592592593 %
+Processed 7.777777777777778 %
+Processed 7.962962962962963 %
+Processed 8.148148148148149 %
+Processed 8.333333333333334 %
+Processed 8.518518518518519 %
+Processed 8.703703703703704 %
+Processed 8.88888888888889 %
+Processed 9.074074074074074 %
+Processed 9.25925925925926 %
+Processed 9.444444444444445 %
+Processed 9.62962962962963 %
+Processed 9.814814814814815 %
+Processed 10.0 %
+Processed 10.185185185185185 %
+Processed 10.37037037037037 %
+Processed 10.555555555555555 %
+Processed 10.74074074074074 %
+Processed 10.925925925925926 %
+Processed 11.11111111111111 %
+FPS: 1.0659257988639437
+Processed 11.296296296296296 %
+Processed 11.481481481481481 %
+Processed 11.666666666666666 %
+Processed 11.851851851851851 %
+Processed 12.037037037037036 %
+Processed 12.222222222222221 %
+Processed 12.407407407407407 %
+Processed 12.592592592592593 %
+Processed 12.777777777777779 %
+Processed 12.962962962962964 %
+Processed 13.148148148148149 %
+Processed 13.333333333333334 %
+Processed 13.518518518518519 %
+Processed 13.703703703703704 %
+Processed 13.88888888888889 %
+Processed 14.074074074074074 %
+Processed 14.25925925925926 %
+Processed 14.444444444444445 %
+Processed 14.62962962962963 %
+Processed 14.814814814814815 %
+Processed 15.0 %
+Processed 15.185185185185185 %
+Processed 15.37037037037037 %
+Processed 15.555555555555555 %
+Processed 15.74074074074074 %
+Processed 15.925925925925926 %
+Processed 16.11111111111111 %
+Processed 16.296296296296298 %
+Processed 16.48148148148148 %
+Processed 16.666666666666668 %
+FPS: 0.9471295819021789
+Processed 16.85185185185185 %
+Processed 17.037037037037038 %
+Processed 17.22222222222222 %
+Processed 17.40740740740741 %
+Processed 17.59259259259259 %
+Processed 17.77777777777778 %
+Processed 17.962962962962962 %
+Processed 18.14814814814815 %
+Processed 18.333333333333332 %
+Processed 18.51851851851852 %
+Processed 18.703703703703702 %
+Processed 18.88888888888889 %
+Processed 19.074074074074073 %
+Processed 19.25925925925926 %
+Processed 19.444444444444443 %
+Processed 19.62962962962963 %
+Processed 19.814814814814813 %
+Processed 20.0 %
+Processed 20.185185185185187 %
+Processed 20.37037037037037 %
+Processed 20.555555555555557 %
+Processed 20.74074074074074 %
+Processed 20.925925925925927 %
+Processed 21.11111111111111 %
+Processed 21.296296296296298 %
+Processed 21.48148148148148 %
+Processed 21.666666666666668 %
+Processed 21.85185185185185 %
+Processed 22.037037037037038 %
+Processed 22.22222222222222 %
+FPS: 0.8957299081017078
+Processed 22.40740740740741 %
+Processed 22.59259259259259 %
+Processed 22.77777777777778 %
+Processed 22.962962962962962 %
+Processed 23.14814814814815 %
+Processed 23.333333333333332 %
+Processed 23.51851851851852 %
+Processed 23.703703703703702 %
+Processed 23.88888888888889 %
+Processed 24.074074074074073 %
+Processed 24.25925925925926 %
+Processed 24.444444444444443 %
+Processed 24.62962962962963 %
+Processed 24.814814814814813 %
+Processed 25.0 %
+Processed 25.185185185185187 %
+Processed 25.37037037037037 %
+Processed 25.555555555555557 %
+Processed 25.74074074074074 %
+Processed 25.925925925925927 %
+Processed 26.11111111111111 %
+Processed 26.296296296296298 %
+Processed 26.48148148148148 %
+Processed 26.666666666666668 %
+Processed 26.85185185185185 %
+Processed 27.037037037037038 %
+Processed 27.22222222222222 %
+Processed 27.40740740740741 %
+Processed 27.59259259259259 %
+Processed 27.77777777777778 %
+FPS: 0.8734072705234135
+Processed 27.962962962962962 %
+Processed 28.14814814814815 %
+Processed 28.333333333333332 %
+Processed 28.51851851851852 %
+Processed 28.703703703703702 %
+Processed 28.88888888888889 %
+Processed 29.074074074074073 %
+Processed 29.25925925925926 %
+Processed 29.444444444444443 %
+Processed 29.62962962962963 %
+Processed 29.814814814814813 %
+Processed 30.0 %
+Processed 30.185185185185187 %
+Processed 30.37037037037037 %
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 2]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 2]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 2]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 2]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 2]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 2]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 2]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 2]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [3, 4, 2]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 2, 3]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 2]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 2]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 2]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 2]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 2]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 2]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 2, 3]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 2]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 2]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 2]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 2]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 2]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 2]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 2]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 2]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 2]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 2]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 2]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 2]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 2]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [3, 4, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [3, 4, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [3, 4, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [3, 4, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [3, 4, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [3, 4, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [3, 4, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [3, 4, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [3, 4, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [3, 4, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [3, 4, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [3, 1, 4]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [3, 4, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [3, 1, 4]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [3, 4, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [3, 4, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [3, 4, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [3, 4, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [3, 4, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [3, 1, 4]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [3, 4, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [3, 4, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [3, 1, 4]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [3, 1, 4]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [3, 4, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [3, 4, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [3, 4, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [3, 4, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [3, 4, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [3, 4, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [3, 4, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [3, 4, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 0]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 0]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 0]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 0]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [3, 4, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [3, 4, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [3, 4, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [3, 4, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [3, 4, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [4, 3, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [3, 4, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [3, 4, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [3, 4, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [3, 4, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [3, 4, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [3, 4, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [3, 4, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [3, 4, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [3, 4, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [3, 4, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [3, 4, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [3, 4, 1]
+Failed to relocalize
+RELOCALIZING against kf  5  and  [3, 4, 1]

@@ -1,0 +1,9 @@
+✨ Pixi task (execute-mono in sageslam-dev): python vslamlab_sageslam_mono.py --sequence_path /home/kritzikal/VSLAM-LAB-Benchmark/CAMCALIB/2-2 --calibration_yaml /home/kritzikal/VSLAM-LAB-Benchmark/CAMCALIB/2-2/calibration.yaml --rgb_csv /home/kritzikal/VSLAM-LAB-Evaluation/sage_combo_combo_area09_pho2048/CAMCALIB/2-2/rgb_exp.csv --exp_folder /home/kritzikal/VSLAM-LAB-Evaluation/sage_combo_combo_area09_pho2048/CAMCALIB/2-2 --exp_it 0 --settings_yaml /home/kritzikal/VSLAM-LAB/Baselines/SAGE-SLAM-DEV/vslamlab_sageslam-dev_settings.yaml --verbose 1 --mode mono --enable_gui false
+[SAGE-SLAM] Running on sequence: /home/kritzikal/VSLAM-LAB-Benchmark/CAMCALIB/2-2
+[SAGE-SLAM] Creating HDF5 from 542 images...
+[SAGE-SLAM] Resizing 1374x1371 -> 640x640 (scale=0.466)
+[SAGE-SLAM] HDF5 created: 666.5 MB
+[SAGE-SLAM] Running Docker container...
+[SAGE-SLAM] Filtered 245 NaN poses, kept 115
+[SAGE-SLAM] Completed in 102.26s
+[SAGE-SLAM] Tracked 115/542 frames

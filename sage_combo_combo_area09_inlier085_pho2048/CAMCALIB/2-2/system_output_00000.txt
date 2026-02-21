@@ -1,0 +1,40 @@
+✨ Pixi task (execute-mono in sageslam-dev): python vslamlab_sageslam_mono.py --sequence_path /home/kritzikal/VSLAM-LAB-Benchmark/CAMCALIB/2-2 --calibration_yaml /home/kritzikal/VSLAM-LAB-Benchmark/CAMCALIB/2-2/calibration.yaml --rgb_csv /home/kritzikal/VSLAM-LAB-Evaluation/sage_combo_combo_area09_inlier085_pho2048/CAMCALIB/2-2/rgb_exp.csv --exp_folder /home/kritzikal/VSLAM-LAB-Evaluation/sage_combo_combo_area09_inlier085_pho2048/CAMCALIB/2-2 --exp_it 0 --settings_yaml /home/kritzikal/VSLAM-LAB/Baselines/SAGE-SLAM-DEV/vslamlab_sageslam-dev_settings.yaml --verbose 1 --mode mono --enable_gui false
+[SAGE-SLAM] Running on sequence: /home/kritzikal/VSLAM-LAB-Benchmark/CAMCALIB/2-2
+[SAGE-SLAM] Creating HDF5 from 542 images...
+[SAGE-SLAM] Resizing 1374x1371 -> 640x640 (scale=0.466)
+[SAGE-SLAM] HDF5 created: 666.5 MB
+[SAGE-SLAM] Running Docker container...
+[SAGE-SLAM] Docker execution finished (exit code 1)
+[bt]: (5) /opt/conda/lib/libstdc++.so.6(+0xabf47) [0x7c2e62d37f47]
+[bt]: (6) /opt/conda/lib/libstdc++.so.6(+0xabf7d) [0x7c2e62d37f7d]
+[bt]: (7) /opt/conda/lib/libstdc++.so.6(__cxa_rethrow+0) [0x7c2e62d3815a]
+[bt]: (8) /opt/conda/lib/python3.8/site-packages/torch/lib/libc10_cuda.so(+0x19f78) [0x7c2e5661cf78]
+[bt]: (9) /opt/conda/lib/python3.8/site-packages/torch/lib/libc10_cuda.so(+0x1b37c) [0x7c2e5661e37c]
+[bt]: (10) /opt/conda/lib/python3.8/site-packages/torch/lib/libc10_cuda.so(+0x1baa3) [0x7c2e5661eaa3]
+[bt]: (11) /opt/conda/lib/python3.8/site-packages/torch/lib/libtorch_cuda.so(+0x111e5b9) [0x7c2e645d85b9]
+[bt]: (12) /opt/conda/lib/python3.8/site-packages/torch/lib/libtorch_cuda.so(+0x111fd4c) [0x7c2e645d9d4c]
+[bt]: (13) /opt/conda/lib/python3.8/site-packages/torch/lib/libtorch_cuda.so(_ZN2at6native20sort_out_stable_cudaERNS_6TensorES2_RKS1_N3c108optionalIbEElb+0x1012) [0x7c2e645df852]
+[bt]: (14) /opt/conda/lib/python3.8/site-packages/torch/lib/libtorch_cuda.so(_ZN2at6native16sort_stable_cudaERKNS_6TensorEN3c108optionalIbEElb+0xba) [0x7c2e645e0d2a]
+[bt]: (15) /opt/conda/lib/python3.8/site-packages/torch/lib/libtorch_cuda.so(_ZN2at6native9sort_cudaERKNS_6TensorElb+0x85) [0x7c2e645e0eb5]
+[bt]: (16) /opt/conda/lib/python3.8/site-packages/torch/lib/libtorch_cuda.so(+0x2f329b1) [0x7c2e663ec9b1]
+[bt]: (17) /opt/conda/lib/python3.8/site-packages/torch/lib/libtorch_cuda.so(+0x2f32a4c) [0x7c2e663eca4c]
+[bt]: (18) /opt/conda/lib/python3.8/site-packages/torch/lib/libtorch_cpu.so(_ZNK2at6Tensor4sortElb+0x12b) [0x7c2ea9fc0dcb]
+[bt]: (19) /opt/conda/lib/python3.8/site-packages/torch/lib/libtorch_cuda.so(_ZN2at6native78_GLOBAL__N__54_tmpxft_00004c6f_00000000_13_Sorting_compute_86_cpp1_ii_e349c0f111median_implERKNS_6TensorEb+0xb0) [0x7c2e65795060]
+[bt]: (20) /opt/conda/lib/python3.8/site-packages/torch/lib/libtorch_cuda.so(_ZN2at6native11median_cudaERKNS_6TensorE+0x24) [0x7c2e65795934]
+[bt]: (21) /opt/conda/lib/python3.8/site-packages/torch/lib/libtorch_cuda.so(+0x2f19ee9) [0x7c2e663d3ee9]
+[bt]: (22) /opt/conda/lib/python3.8/site-packages/torch/lib/libtorch_cuda.so(+0x2f19f75) [0x7c2e663d3f75]
+[bt]: (23) /opt/conda/lib/python3.8/site-packages/torch/lib/libtorch_cpu.so(+0x17ee463) [0x7c2ea9aaa463]
+[bt]: (24) /opt/conda/lib/python3.8/site-packages/torch/lib/libtorch_cpu.so(+0x3317767) [0x7c2eab5d3767]
+[bt]: (25) /opt/conda/lib/python3.8/site-packages/torch/lib/libtorch_cpu.so(+0x3317a98) [0x7c2eab5d3a98]
+[bt]: (26) /opt/conda/lib/python3.8/site-packages/torch/lib/libtorch_cpu.so(_ZN2at6medianERKNS_6TensorE+0x115) [0x7c2ea9771425]
+[bt]: (27) /home/kritzikal/build/Release/sources/core/libdf_core.so(_ZN2df6MapperIfLi16EE17CorrectDepthScaleERKSt10shared_ptrINS_8KeyframeIfEEES7_+0x1203) [0x7c2eb1bb3093]
+[bt]: (28) /home/kritzikal/build/Release/sources/core/libdf_core.so(_ZN2df6MapperIfLi16EE15EnqueueKeyframeERKSt10shared_ptrINS_5FrameIfEEERKSt6vectorIlSaIlEE+0x1ad) [0x7c2eb1bb3edd]
+[bt]: (29) /home/kritzikal/build/Release/sources/core/libdf_core.so(_ZN2df11DeepFactorsIfLi16EE12ProcessFrameEdRKN2cv3MatE+0xfee) [0x7c2eb1be080e]
+[bt]: (30) /home/kritzikal/build/Release/bin/df_demo(+0x191da) [0x5cdccb2d91da]
+[bt]: (31) /home/kritzikal/build/Release/bin/df_demo(+0x1c8be) [0x5cdccb2dc8be]
+[bt]: (32) /home/kritzikal/build/Release/bin/df_demo(main+0x11ff) [0x5cdccb2d312f]
+[bt]: (33) /usr/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xf3) [0x7c2e62abe083]
+[bt]: (34) /home/kritzikal/build/Release/bin/df_demo(+0x159fe) [0x5cdccb2d59fe]
+[SAGE-SLAM] Warning: No trajectory file found in /tmp/sageslam_n7iwbype/output/run_data_2026-02-21-06:19:01
+[SAGE-SLAM] Output files: ['/tmp/sageslam_n7iwbype/output/run_data_2026-02-21-06:19:01', '/tmp/sageslam_n7iwbype/output/run_data_2026-02-21-06:19:01/df_demo.INFO', '/tmp/sageslam_n7iwbype/output/run_data_2026-02-21-06:19:01/info.log20260221-061904.1', '/tmp/sageslam_n7iwbype/output/run_data_2026-02-21-06:19:01/df.flags']
+[SAGE-SLAM] Completed in 45.07s

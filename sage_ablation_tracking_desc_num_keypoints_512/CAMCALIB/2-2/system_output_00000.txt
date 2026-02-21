@@ -1,0 +1,40 @@
+✨ Pixi task (execute-mono in sageslam-dev): python vslamlab_sageslam_mono.py --sequence_path /home/kritzikal/VSLAM-LAB-Benchmark/CAMCALIB/2-2 --calibration_yaml /home/kritzikal/VSLAM-LAB-Benchmark/CAMCALIB/2-2/calibration.yaml --rgb_csv /home/kritzikal/VSLAM-LAB-Evaluation/sage_ablation_tracking_desc_num_keypoints_512/CAMCALIB/2-2/rgb_exp.csv --exp_folder /home/kritzikal/VSLAM-LAB-Evaluation/sage_ablation_tracking_desc_num_keypoints_512/CAMCALIB/2-2 --exp_it 0 --settings_yaml /home/kritzikal/VSLAM-LAB/Baselines/SAGE-SLAM-DEV/vslamlab_sageslam-dev_settings.yaml --verbose 1 --mode mono --enable_gui false
+[SAGE-SLAM] Running on sequence: /home/kritzikal/VSLAM-LAB-Benchmark/CAMCALIB/2-2
+[SAGE-SLAM] Creating HDF5 from 542 images...
+[SAGE-SLAM] Resizing 1374x1371 -> 640x640 (scale=0.466)
+[SAGE-SLAM] HDF5 created: 666.5 MB
+[SAGE-SLAM] Running Docker container...
+[SAGE-SLAM] Docker execution finished (exit code 2)
+
+Various files include modifications (c) NVIDIA CORPORATION.  All rights reserved.
+
+This container image and its contents are governed by the NVIDIA Deep Learning Container License.
+By pulling and using the container, you accept the terms and conditions of this license:
+https://developer.nvidia.com/ngc/nvidia-deep-learning-container-license
+Failed to detect NVIDIA driver version.
+
+NOTE: MOFED driver for multi-node communication was not detected.
+      Multi-node communication performance may be reduced.
+
+I0221 04:34:51.495553     1 main.cpp:370] Logging directory: /data/output/run_data_2026-02-21-04:34:51
+I0221 04:34:54.157186     1 live_demo.cpp:147] [LiveDemo<CS>::ProcessingLoop] Entering processing loop
+I0221 04:34:54.157202    81 deepfactors.cpp:1252] [DeepFactors<Scalar, CS>::MappingBackend] Mapping update thread started
+I0221 04:34:54.157249     1 live_demo.cpp:161] [LiveDemo<CS>::ProcessingLoop] Initializing system on the first frame
+I0221 04:34:54.157503     1 live_demo.cpp:164] [LiveDemo<CS>::ProcessingLoop] Bootstrap frame 0(0)
+I0221 04:34:55.795734     1 live_demo.cpp:206] [LiveDemo<CS>::ProcessingLoop] Process frame 1(1)
+I0221 04:35:04.894456     1 live_demo.cpp:206] [LiveDemo<CS>::ProcessingLoop] Process frame 2(2)
+I0221 04:35:04.924903    81 mapper.cpp:588] [Mapper<Scalar, CS>::MappingStep] variablesRelinearized: 3
+I0221 04:35:04.952404     1 live_demo.cpp:206] [LiveDemo<CS>::ProcessingLoop] Process frame 3(3)
+I0221 04:35:04.997402     1 live_demo.cpp:206] [LiveDemo<CS>::ProcessingLoop] Process frame 4(4)
+I0221 04:35:05.047184     1 live_demo.cpp:206] [LiveDemo<CS>::ProcessingLoop] Process frame 5(5)
+I0221 04:35:05.096220     1 live_demo.cpp:206] [LiveDemo<CS>::ProcessingLoop] Process frame 6(6)
+I0221 04:35:05.218618     1 deepfactors.cpp:1715] [DeepFactors<Scalar, CS>::ProcessFrame] Tracker switching from keyframe 1 to new keyframe 2 to track
+I0221 04:35:05.218881     1 live_demo.cpp:206] [LiveDemo<CS>::ProcessingLoop] Process frame 7(7)
+I0221 04:35:05.383358     1 deepfactors.cpp:1715] [DeepFactors<Scalar, CS>::ProcessFrame] Tracker switching from keyframe 2 to new keyframe 3 to track
+I0221 04:35:05.383615     1 live_demo.cpp:206] [LiveDemo<CS>::ProcessingLoop] Process frame 8(8)
+GPUassert: out of memory /home/kritzikal/system/sources/cuda/photometric_factor_kernels.cpp 1137
+I0221 04:35:05.889590     1 deepfactors.cpp:1715] [DeepFactors<Scalar, CS>::ProcessFrame] Tracker switching from keyframe 3 to new keyframe 4 to track
+I0221 04:35:05.889962     1 live_demo.cpp:206] [LiveDemo<CS>::ProcessingLoop] Process frame 9(9)
+[SAGE-SLAM] Warning: No trajectory file found in /tmp/sageslam_87hvvoec/output/run_data_2026-02-21-04:34:51
+[SAGE-SLAM] Output files: ['/tmp/sageslam_87hvvoec/output/run_data_2026-02-21-04:34:51', '/tmp/sageslam_87hvvoec/output/run_data_2026-02-21-04:34:51/df_demo.INFO', '/tmp/sageslam_87hvvoec/output/run_data_2026-02-21-04:34:51/df.flags', '/tmp/sageslam_87hvvoec/output/run_data_2026-02-21-04:34:51/info.log20260221-043454.1']
+[SAGE-SLAM] Completed in 45.60s

@@ -1,0 +1,50 @@
+✨ Pixi task (execute-mono in oneslam-dev): python vslamlab_oneslam_mono.py --sequence_path /home/kritzikal/VSLAM-LAB-Benchmark/CAMCALIB/2-2 --calibration_yaml /home/kritzikal/VSLAM-LAB-Benchmark/CAMCALIB/2-2/calibration.yaml --rgb_csv /home/kritzikal/VSLAM-LAB-Evaluation/tune_025_point_sampler_sift/CAMCALIB/2-2/rgb_exp.csv --exp_folder /home/kritzikal/VSLAM-LAB-Evaluation/tune_025_point_sampler_sift/CAMCALIB/2-2 --exp_it 0 --settings_yaml /home/kritzikal/VSLAM-LAB/Baselines/OneSLAM-DEV/vslamlab_oneslam-dev_settings.yaml --verbose 1 --mode mono
+[OneSLAM] Running on sequence: /home/kritzikal/VSLAM-LAB-Benchmark/CAMCALIB/2-2
+[OneSLAM] Settings: {'lumen_mask_low_threshold': 0.05, 'lumen_mask_high_threshold': 0.95, 'ransac_localization': True, 'update_localized_pose': False, 'depth_scale': 3.0, 'depth_estimator': 'constant', 'keyframe_subsample': 4, 'keyframe_decision': 'subsample', 'section_length': 13, 'past_frame_size': 5, 'tracking_ba_iterations': 20, 'local_ba_size': 30, 'global_ba_iterations': 0, 'point_sampler': 'sift', 'pose_guesser': 'last_pose', 'tracked_point_num_min': 200, 'tracked_point_num_max': 2000, 'localization_track_num': 50, 'minimum_new_points': 0, 'point_resample_cooldown': 1, 'cotracker_model': 'cotracker_stride_4_wind_8', 'cotracker_window_size': 8, 'img_width': -1, 'img_height': -1}
+[OneSLAM] Undistorting images: dist=[-0.13314236  0.12254656 -0.00310511 -0.00491375 -0.03490334]
+[OneSLAM] Original intrinsics: fx=875.4 fy=876.2 cx=655.1 cy=633.1
+[OneSLAM] New intrinsics: fx=840.2 fy=843.9 cx=644.8 cy=626.9
+[OneSLAM] Using CLI interface
+[OneSLAM] Command: python /home/kritzikal/VSLAM-LAB/Baselines/OneSLAM-DEV/run_slam.py --data_root /home/kritzikal/VSLAM-LAB-Evaluation/tune_025_point_sampler_sift/CAMCALIB/2-2/oneslam_work_00000 --output_folder /home/kritzikal/VSLAM-LAB-Evaluation/tune_025_point_sampler_sift/CAMCALIB/2-2/oneslam_output_00000 --lumen_mask_low_threshold 0.05 --lumen_mask_high_threshold 0.95 --depth_scale 3.0 --depth_estimator constant --keyframe_subsample 4 --keyframe_decision subsample --section_length 13 --past_frame_size 5 --tracking_ba_iterations 20 --local_ba_size 30 --global_ba_iterations 0 --point_sampler sift --pose_guesser last_pose --tracked_point_num_min 200 --tracked_point_num_max 2000 --localization_track_num 50 --minimum_new_points 0 --point_resample_cooldown 1 --cotracker_model cotracker_stride_4_wind_8 --cotracker_window_size 8 --ransac_localization
+26]
+00000404: [ 0.23033276 -1.02015804 -0.25025576]
+00000408: [ 0.29084898 -1.01649171 -0.21335369]
+00000412: [ 0.30407299 -1.01834926 -0.23091744]
+00000416: [ 0.30310095 -1.01856538 -0.23845419]
+00000420: [ 0.30210707 -1.01715604 -0.24289896]
+00000424: [ 0.30258629 -1.01788708 -0.24337817]
+00000428: [ 0.30307154 -1.0184462  -0.24392723]
+00000432: [ 0.30272827 -1.01681061 -0.24364585]
+00000436: [ 0.31011542 -1.01966895 -0.25115163]
+00000440: [ 0.31220639 -1.02035231 -0.25271947]
+00000444: [ 0.31416203 -1.02065764 -0.25325512]
+00000448: [ 0.3139175  -1.01873462 -0.25217985]
+00000452: [ 0.31465468 -1.01744169 -0.25323776]
+00000456: [ 0.31473776 -1.01612497 -0.25352231]
+00000460: [ 0.31906852 -1.01676018 -0.25414905]
+00000464: [ 0.32091588 -1.01672287 -0.25530262]
+00000468: [ 0.32279821 -1.01345554 -0.25614543]
+00000472: [ 0.40208599 -1.01374204 -0.23008036]
+00000476: [ 0.46536989 -1.05126916 -0.22534846]
+00000480: [ 0.59577604 -1.04632501 -0.11941905]
+00000484: [ 0.59005655 -1.05587107 -0.16056425]
+00000488: [ 0.57197372 -1.07167072 -0.18539141]
+00000492: [ 0.56579026 -1.07416773 -0.20831582]
+00000496: [ 0.54794803 -1.08529762 -0.23745237]
+00000500: [ 0.53832975 -1.08747897 -0.24115119]
+00000504: [ 0.53667351 -1.08832635 -0.25304156]
+00000508: [ 0.51552217 -1.09572725 -0.25816439]
+00000512: [ 0.64293972 -1.07512307 -0.19356417]
+00000516: [ 0.70955556 -1.0587213  -0.16582102]
+00000520: [ 0.73570985 -1.06036916 -0.14017411]
+00000524: [ 0.75836193 -1.07327484 -0.1318958 ]
+00000528: [ 0.77669242 -1.07461797 -0.10956325]
+00000532: [ 0.81035113 -1.13700349  0.03850484]
+00000536: [ 0.83552269 -1.1526109   0.07436487]
+00000540: [ 0.85530827 -1.15424148  0.08685425]
+Writing tum poses ...
+Wrote poses to /home/kritzikal/VSLAM-LAB-Evaluation/tune_025_point_sampler_sift/CAMCALIB/2-2/oneslam_output_00000/exp_02172026_17:22:50/poses_pred.txt
+Written data to /home/kritzikal/VSLAM-LAB-Evaluation/tune_025_point_sampler_sift/CAMCALIB/2-2/oneslam_output_00000/exp_02172026_17:22:50
+Done.
+
+[OneSLAM] Completed in 400.91s, tracked 136/542 frames

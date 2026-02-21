@@ -1,0 +1,2 @@
+method_name,dataset_name,sequence_name,exp_it,STATUS,SUCCESS,TIME,RAM,SWAP,GPU,COMMENTS,EVALUATION
+sageslam-dev,camcalib,2-2,0,completed,False,50.03213810920715,4.033336639404297,0.0,1.52862548828125,,none

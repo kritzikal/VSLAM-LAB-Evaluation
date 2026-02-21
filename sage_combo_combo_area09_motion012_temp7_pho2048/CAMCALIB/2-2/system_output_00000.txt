@@ -1,0 +1,40 @@
+✨ Pixi task (execute-mono in sageslam-dev): python vslamlab_sageslam_mono.py --sequence_path /home/kritzikal/VSLAM-LAB-Benchmark/CAMCALIB/2-2 --calibration_yaml /home/kritzikal/VSLAM-LAB-Benchmark/CAMCALIB/2-2/calibration.yaml --rgb_csv /home/kritzikal/VSLAM-LAB-Evaluation/sage_combo_combo_area09_motion012_temp7_pho2048/CAMCALIB/2-2/rgb_exp.csv --exp_folder /home/kritzikal/VSLAM-LAB-Evaluation/sage_combo_combo_area09_motion012_temp7_pho2048/CAMCALIB/2-2 --exp_it 0 --settings_yaml /home/kritzikal/VSLAM-LAB/Baselines/SAGE-SLAM-DEV/vslamlab_sageslam-dev_settings.yaml --verbose 1 --mode mono --enable_gui false
+[SAGE-SLAM] Running on sequence: /home/kritzikal/VSLAM-LAB-Benchmark/CAMCALIB/2-2
+[SAGE-SLAM] Creating HDF5 from 542 images...
+[SAGE-SLAM] Resizing 1374x1371 -> 640x640 (scale=0.466)
+[SAGE-SLAM] HDF5 created: 666.5 MB
+[SAGE-SLAM] Running Docker container...
+[SAGE-SLAM] Docker execution finished (exit code 1)
+W0221 06:15:32.434412    81 deepfactors.cpp:1290] [DeepFactors<Scalar, CS>::MappingBackend] Exception in MappingStep: expected_k._equalsBoxedAndUnboxed(dispatchTable_[iter])INTERNAL ASSERT FAILED at "../aten/src/ATen/core/dispatch/OperatorEntry.cpp":340, please report a bug to PyTorch. Canonical state
+~~~~~~~~~~~
+name: .memory_format
+schema: (none)
+
+
+Computed table:
+~~~~~~~~~~~
+
+Exception raised from checkInvariants at ../aten/src/ATen/core/dispatch/OperatorEntry.cpp:340 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x6c (0x7eb62ffda39c in /opt/conda/lib/python3.8/site-packages/torch/lib/libc10.so)
+frame #1: c10::detail::torchCheckFail(char const*, char const*, unsigned int, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&) + 0xfa (0x7eb62ffa744c in /opt/conda/lib/python3.8/site-packages/torch/lib/libc10.so)
+frame #2: c10::detail::torchInternalAssertFail(char const*, char const*, unsigned int, char const*, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&) + 0x53 (0x7eb62ffd8303 in /opt/conda/lib/python3.8/site-packages/torch/lib/libc10.so)
+frame #3: c10::impl::OperatorEntry::checkInvariants() const + 0xb0e (0x7eb6271d6dde in /opt/conda/lib/python3.8/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10::impl::OperatorEntry::reportError(c10::DispatchKey) const + 0x31 (0x7eb6271d72d1 in /opt/conda/lib/python3.8/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: at::empty(c10::ArrayRef<long>, c10::TensorOptions, c10::optional<c10::MemoryFormat>) + 0x5ca (0x7eb62783c6ba in /opt/conda/lib/python3.8/site-packages/torch/lib/libtorch_cpu.so)
+frame #6: at::from_blob(void*, c10::ArrayRef<long>, c10::ArrayRef<long>, c10::TensorOptions const&) + 0x1f0 (0x7eb62faa5620 in /home/kritzikal/build/Release/sources/core/libdf_core.so)
+frame #7: at::Tensor df::EigenVectorToTensor<double, -1>(Eigen::Matrix<double, -1, 1, ((Eigen::StorageOptions)0)|((((-1)==(1))&&((1)!=(1)))?((Eigen::StorageOptions)1) : ((((1)==(1))&&((-1)!=(1)))?((Eigen::StorageOptions)0) : ((Eigen::StorageOptions)0))), -1, 1>, c10::TensorOptions const&) + 0x29c (0x7eb62faa9dbc in /home/kritzikal/build/Release/sources/core/libdf_core.so)
+frame #8: df::PhotometricFactor<float, 16>::ComputeError(Sophus::SE3<float, 0> const&, Sophus::SE3<float, 0> const&, Eigen::Matrix<double, -1, 1, 0, -1, 1> const&, float const&) const + 0xdc (0x7eb62fadfb6c in /home/kritzikal/build/Release/sources/core/libdf_core.so)
+frame #9: df::PhotometricFactor<float, 16>::error(gtsam::Values const&) const + 0xb5 (0x7eb62fae0615 in /home/kritzikal/build/Release/sources/core/libdf_core.so)
+frame #10: gtsam::NonlinearFactorGraph::error(gtsam::Values const&) const + 0x37 (0x7eb5e11b9f07 in /home/kritzikal/system/thirdparty/install_Release/lib/libgtsam.so.4)
+frame #11: gtsam::ISAM2::updateDelta(bool) const + 0x18a (0x7eb5e1178bca in /home/kritzikal/system/thirdparty/install_Release/lib/libgtsam.so.4)
+frame #12: gtsam::ISAM2::update(gtsam::NonlinearFactorGraph const&, gtsam::Values const&, gtsam::ISAM2UpdateParams const&) + 0x3cd (0x7eb5e117eabd in /home/kritzikal/system/thirdparty/install_Release/lib/libgtsam.so.4)
+frame #13: gtsam::ISAM2::update(gtsam::NonlinearFactorGraph const&, gtsam::Values const&, std::vector<unsigned long, tbb::tbb_allocator<unsigned long> > const&, boost::optional<gtsam::FastMap<unsigned long, int> > const&, boost::optional<gtsam::FastList<unsigned long> > const&, boost::optional<gtsam::FastList<unsigned long> > const&, bool) + 0x172 (0x7eb5e117e3c2 in /home/kritzikal/system/thirdparty/install_Release/lib/libgtsam.so.4)
+frame #14: df::Mapper<float, 16>::MappingStep(std::vector<long, std::allocator<long> > const&, bool) + 0x6ba (0x7eb62fbaffda in /home/kritzikal/build/Release/sources/core/libdf_core.so)
+frame #15: df::DeepFactors<float, 16>::MappingBackend() + 0x1ed (0x7eb62fbd39cd in /home/kritzikal/build/Release/sources/core/libdf_core.so)
+frame #16: df::DeepFactors<float, 16>::MappingBackendWrapper(void*) + 0xd (0x7eb62fbd3f5d in /home/kritzikal/build/Release/sources/core/libdf_core.so)
+frame #17: <unknown function> + 0x8609 (0x7eb63041f609 in /usr/lib/x86_64-linux-gnu/libpthread.so.0)
+frame #18: clone + 0x43 (0x7eb5e0bb9353 in /usr/lib/x86_64-linux-gnu/libc.so.6)
+ - skipping this mapping step
+[SAGE-SLAM] Warning: No trajectory file found in /tmp/sageslam_stiu7w8w/output/run_data_2026-02-21-06:15:17
+[SAGE-SLAM] Output files: ['/tmp/sageslam_stiu7w8w/output/run_data_2026-02-21-06:15:17', '/tmp/sageslam_stiu7w8w/output/run_data_2026-02-21-06:15:17/df_demo.INFO', '/tmp/sageslam_stiu7w8w/output/run_data_2026-02-21-06:15:17/info.log20260221-061520.1', '/tmp/sageslam_stiu7w8w/output/run_data_2026-02-21-06:15:17/df.flags']
+[SAGE-SLAM] Completed in 44.64s

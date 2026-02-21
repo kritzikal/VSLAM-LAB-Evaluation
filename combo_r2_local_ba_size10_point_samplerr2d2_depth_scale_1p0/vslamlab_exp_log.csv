@@ -1,0 +1,2 @@
+method_name,dataset_name,sequence_name,exp_it,STATUS,SUCCESS,TIME,RAM,SWAP,GPU,COMMENTS,EVALUATION
+oneslam-dev,camcalib,2-2,0,completed,False,50.033902168273926,3.748218536376953,0.0,6.61151123046875,,none
